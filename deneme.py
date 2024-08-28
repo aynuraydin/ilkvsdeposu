@@ -1,1 +1,1 @@
-print("Ahmet hoca bana github öğretti")
+print("Ahmet hoca bana github öğretti...")
