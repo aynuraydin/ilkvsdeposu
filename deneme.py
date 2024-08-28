@@ -1,0 +1,1 @@
+print("Ahmet hoca bana github öğretti")
